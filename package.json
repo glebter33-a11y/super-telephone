@@ -1,0 +1,31 @@
+{
+  "name": "super-telephone-messenger",
+  "version": "1.0.0",
+  "description": "📞 Super Telephone - мощный мессенджер с комнатами, приватными сообщениями и функцией крика",
+  "main": "messenger.js",
+  "scripts": {
+    "start": "node messenger.js",
+    "dev": "nodemon messenger.js"
+  },
+  "keywords": [
+    "messenger",
+    "chat",
+    "websocket",
+    "socketio",
+    "realtime",
+    "telephone"
+  ],
+  "author": "Super Telephone Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "localtunnel": "^2.0.2",
+    "socket.io": "^4.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
